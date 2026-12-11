@@ -1,403 +1,12 @@
 
-
-:root {
-    --navy: #173b70;
-    --blue: #dce8fa;
-    --blue-light: #f3f7ff;
-    --pink: #f9ddec;
-    --white: #ffffff;
-    --text: #17345d;
-    --shadow: 0 4px 10px rgba(25, 49, 83, 0.16);
-}
-
-/* GENERAL SETTINGS */
-
-* {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
-}
-
-html {
-    scroll-behavior: smooth;
-}
-
-body {
-    font-family: Arial, Helvetica, sans-serif;
-    color: var(--text);
-    background: var(--white);
-    line-height: 1.55;
-}
-
-a {
-    color: inherit;
-    text-decoration: none;
-}
-
-img {
-    display: block;
-    width: 100%;
-    object-fit: cover;
-}
-
-/* =====================================
-   HEADER AND NAVIGATION
-   ===================================== */
-
-.site-header {
-    width: 100%;
-    min-height: 76px;
-    padding: 12px 5%;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 24px;
-    background: var(--white);
-    border-bottom: 1px solid #edf1f8;
-}
-
-.brand {
-    display: flex;
-    align-items: center;
-    gap: 10px;
-    color: var(--navy);
-    font-size: clamp(1.5rem, 3vw, 2.35rem);
-    font-weight: 900;
-    letter-spacing: 1px;
-    white-space: nowrap;
-}
-
-.brand-mark {
-    font-size: 1.6em;
-    line-height: 1;
-}
-
-.main-nav {
-    display: flex;
-    align-items: center;
-    gap: 14px;
-}
-
-.main-nav a {
-    padding: 9px 21px;
-    border-radius: 30px;
-    background: var(--blue);
-    color: var(--navy);
-    font-size: 0.9rem;
-    font-weight: 700;
-    transition: background 0.2s ease, transform 0.2s ease;
-}
-
-.main-nav a:hover {
-    background: #c8daf5;
-    transform: translateY(-2px);
-}
-
-/* =====================================
-   HERO SECTION
-   ===================================== */
-
-.hero {
-    background: var(--blue);
-    padding: 36px 5% 28px;
-    overflow: hidden;
-}
-
-.hero h1 {
-    max-width: 760px;
-    margin: 0 auto 26px;
-    color: var(--navy);
-    font-size: clamp(1.8rem, 4vw, 3rem);
-    line-height: 1.12;
-    font-weight: 900;
-    letter-spacing: 0.3px;
-}
-
-.hero-images {
-    display: grid;
-    grid-template-columns: 1.15fr 1fr 0.8fr 1fr;
-    gap: 12px;
-    align-items: center;
-    max-width: 1250px;
-    margin: 0 auto;
-}
-
-.hero-images img {
-    height: 155px;
-    border-radius: 4px;
-}
-
-.hero-images img:nth-child(2),
-.hero-images img:nth-child(3) {
-    height: 180px;
-}
-
-/* =====================================
-   MAIN CONTENT SECTIONS
-   ===================================== */
-
-.content {
-    max-width: 1400px;
-    margin: 0 auto;
-    padding: 28px 4%;
-}
-
-.feature-row {
-    display: grid;
-    grid-template-columns: 1.05fr 0.95fr;
-    align-items: center;
-    gap: 28px;
-    margin: 22px 0 48px;
-}
-
-/* Alternating content layout */
-
-.feature-row.reverse .feature-image {
-    order: 2;
-}
-
-.feature-row.reverse .feature-copy {
-    order: 1;
-}
-
-/* CONTENT IMAGES */
-
-.feature-image {
-    padding: 9px;
-    background: var(--blue-light);
-    box-shadow: var(--shadow);
-}
-
-.feature-image img {
-    height: 270px;
-    border-radius: 5px;
-}
-
-/* CONTENT TEXT CARDS */
-
-.feature-copy {
-    min-height: 220px;
-    padding: 30px 34px;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    background: var(--blue);
-    border-radius: 14px;
-    box-shadow: var(--shadow);
-}
-
-.feature-copy h2 {
-    margin-bottom: 12px;
-    color: var(--navy);
-    font-size: clamp(1.35rem, 2.4vw, 2rem);
-    line-height: 1.2;
-    font-weight: 900;
-}
-
-.feature-copy p {
-    max-width: 460px;
-    margin: 0 0 16px 16px;
-    font-size: 1rem;
-    font-weight: 600;
-}
-
-/* LEARN MORE LINK */
-
-.learn-more {
-    align-self: flex-start;
-    margin-left: 16px;
-    padding: 8px 18px;
-    color: #07172d;
-    font-weight: 900;
-    border-radius: 20px;
-    transition: background 0.2s ease;
-}
-
-.learn-more:hover {
-    background: var(--white);
-}
-
-/* =====================================
-   ABOUT ME AND SUBSCRIPTION SECTION
-   ===================================== */
-
-.bottom-section {
-    max-width: 1300px;
-    margin: 10px auto 55px;
-    padding: 0 5%;
-    display: grid;
-    grid-template-columns: 0.85fr 1.15fr;
-    align-items: center;
-    gap: 50px;
-}
-
-/* ABOUT ME CARD */
-
-.about-card {
-    padding: 28px;
-    text-align: center;
-    background: var(--blue);
-    border: 1px solid #b9cce8;
-    border-radius: 18px;
-    box-shadow: var(--shadow);
-}
-
-.about-card h2 {
-    margin-bottom: 12px;
-    color: var(--navy);
-    font-size: 1.5rem;
-}
-
-/* PROFILE ICON */
-
-.profile-icon {
-    width: 92px;
-    height: 92px;
-    margin: 0 auto 18px;
-    display: grid;
-    place-items: center;
-    border-radius: 50%;
-    background: linear-gradient(145deg, #7bd3f2, #2879c8);
-    color: white;
-    font-size: 3rem;
-}
-
-.about-card p {
-    text-align: left;
-    font-weight: 600;
-}
-
-/* SUBSCRIBE CARD */
-
-.subscribe-card {
-    padding: 34px;
-    background: var(--blue);
-    border-radius: 20px;
-    box-shadow: var(--shadow);
-    text-align: center;
-}
-
-.subscribe-card h2 {
-    margin-bottom: 6px;
-    color: var(--navy);
-    font-size: 1.6rem;
-}
-
-.subscribe-card p {
-    margin-bottom: 18px;
-}
-
-/* SUBSCRIPTION FORM */
-
-.subscribe-form {
-    display: grid;
-    gap: 12px;
-}
-
-.subscribe-form input {
-    width: 100%;
-    min-height: 44px;
-    padding: 12px 18px;
-    border: 0;
-    outline: none;
-    border-radius: 30px;
-    background: var(--pink);
-    color: var(--text);
-    text-align: center;
-    font: inherit;
-}
-
-.subscribe-form input::placeholder {
-    color: #73536a;
-}
-
-.subscribe-form button {
-    min-height: 44px;
-    border: 0;
-    border-radius: 30px;
-    background: var(--pink);
-    color: var(--text);
-    font-weight: 800;
-    cursor: pointer;
-    transition: filter 0.2s ease;
-}
-
-.subscribe-form button:hover {
-    filter: brightness(0.96);
-}
-
-.form-note {
-    min-height: 20px;
-    margin-top: 10px;
-    font-size: 0.85rem;
-}
-
-/* =====================================
-   FOOTER
-   ===================================== */
-
-.site-footer {
-    padding: 24px 5%;
-    background: var(--blue);
-    text-align: center;
-}
-
-.footer-details {
-    display: flex;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: 12px 32px;
-    margin-bottom: 16px;
-    font-size: 0.95rem;
-    font-weight: 700;
-}
-
-/* SOCIAL MEDIA ICONS */
-
-.social-links {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 16px;
-    margin-top: 10px;
-}
-
-.social-links a {
-    width: 42px;
-    height: 42px;
-    display: grid;
-    place-items: center;
-    border-radius: 50%;
-    background: var(--pink);
-    color: var(--navy);
-    font-size: 0.85rem;
-    font-weight: 900;
-    transition: transform 0.2s ease;
-}
-
-.social-links a:hover {
-    transform: translateY(-3px);
-}
-
-.copyright {
-    margin-top: 16px;
-    font-size: 0.85rem;
-}
-
-/* =====================================
-   TABLET RESPONSIVENESS
-   ===================================== */
-
 @media (max-width: 800px) {
 
     .site-header {
-        padding: 14px 4%;
-        flex-wrap: wrap;
+        padding: 12px 4%;
     }
 
     .brand {
-        font-size: 1.65rem;
+        font-size: 1.5rem;
     }
 
     .main-nav {
@@ -405,8 +14,8 @@ img {
     }
 
     .main-nav a {
-        padding: 8px 14px;
-        font-size: 0.82rem;
+        padding: 8px 13px;
+        font-size: 0.8rem;
     }
 
     .hero {
@@ -414,23 +23,141 @@ img {
     }
 
     .hero h1 {
-        margin-bottom: 0;
         font-size: 2rem;
+        margin-bottom: 22px;
     }
 
+    /* Keep the four hero images visible */
     .hero-images {
-        display: none;
+        display: grid;
+        grid-template-columns: 1.15fr 1fr 0.8fr 1fr;
+        gap: 9px;
+    }
+
+    .hero-images img {
+        height: 125px;
+    }
+
+    .hero-images img:nth-child(2),
+    .hero-images img:nth-child(3) {
+        height: 145px;
     }
 
     .content {
-        padding: 18px 4%;
+        padding: 20px 4%;
+    }
+
+    /* Keep image and text side by side */
+    .feature-row {
+        grid-template-columns: 1.05fr 0.95fr;
+        gap: 18px;
+        margin: 22px 0 40px;
+    }
+
+    .feature-row.reverse .feature-image {
+        order: 2;
+    }
+
+    .feature-row.reverse .feature-copy {
+        order: 1;
+    }
+
+    .feature-image img {
+        height: 200px;
+    }
+
+    .feature-copy {
+        min-height: 180px;
+        padding: 20px;
+    }
+
+    .feature-copy h2 {
+        font-size: 1.2rem;
+    }
+
+    .feature-copy p {
+        font-size: 0.85rem;
+        margin-left: 10px;
+    }
+
+    .learn-more {
+        margin-left: 10px;
+    }
+
+    /* About Me and Subscribe stay side by side */
+    .bottom-section {
+        grid-template-columns: 0.85fr 1.15fr;
+        gap: 25px;
+        padding: 0 5%;
+    }
+
+    .about-card,
+    .subscribe-card {
+        padding: 22px;
+    }
+
+    .profile-icon {
+        width: 75px;
+        height: 75px;
+    }
+}
+
+/* =====================================
+   MOBILE RESPONSIVENESS
+   ===================================== */
+
+@media (max-width: 600px) {
+
+    .site-header {
+        flex-direction: column;
+        justify-content: center;
+        gap: 12px;
+        padding: 14px 4%;
+    }
+
+    .brand {
+        justify-content: center;
+        font-size: 1.5rem;
+    }
+
+    .main-nav {
+        width: 100%;
+        justify-content: center;
+        gap: 7px;
+    }
+
+    .main-nav a {
+        padding: 8px 12px;
+        font-size: 0.75rem;
+    }
+
+    .hero {
+        padding: 25px 5%;
+    }
+
+    .hero h1 {
+        font-size: 1.65rem;
+    }
+
+    .hero-images {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-images img,
+    .hero-images img:nth-child(2),
+    .hero-images img:nth-child(3) {
+        height: 115px;
+    }
+
+    .content {
+        padding: 16px 5%;
     }
 
     .feature-row,
     .feature-row.reverse {
         grid-template-columns: 1fr;
         gap: 0;
-        margin: 20px 0 38px;
+        margin: 20px 0 32px;
     }
 
     .feature-row.reverse .feature-image,
@@ -438,25 +165,24 @@ img {
         order: initial;
     }
 
-    .feature-image {
-        padding: 7px;
-    }
-
     .feature-image img {
-        height: 245px;
+        height: 210px;
     }
 
     .feature-copy {
         min-height: auto;
-        padding: 24px;
-        border-radius: 0 0 14px 14px;
+        padding: 22px;
     }
 
     .feature-copy h2 {
-        font-size: 1.45rem;
+        font-size: 1.3rem;
     }
 
-    .feature-copy p,
+    .feature-copy p {
+        font-size: 0.9rem;
+        margin-left: 0;
+    }
+
     .learn-more {
         margin-left: 0;
     }
@@ -467,78 +193,15 @@ img {
         margin-bottom: 35px;
     }
 
-    .about-card {
-        max-width: 520px;
-        width: 100%;
-        margin: 0 auto;
-    }
-}
-
-/* =====================================
-   MOBILE RESPONSIVENESS
-   ===================================== */
-
-@media (max-width: 480px) {
-
-    .site-header {
-        justify-content: center;
-        gap: 12px;
-    }
-
-    .brand {
-        width: 100%;
-        justify-content: center;
-        font-size: 1.75rem;
-    }
-
-    .main-nav {
-        width: 100%;
-        justify-content: center;
-        gap: 8px;
-    }
-
-    .main-nav a {
-        padding: 8px 13px;
-        font-size: 0.78rem;
-    }
-
-    .hero {
-        padding: 28px 7%;
-    }
-
-    .hero h1 {
-        font-size: 1.85rem;
-    }
-
-    .feature-image img {
-        height: 205px;
-    }
-
-    .feature-copy {
-        padding: 20px;
-    }
-
-    .feature-copy h2 {
-        font-size: 1.3rem;
-    }
-
-    .feature-copy p {
-        font-size: 0.93rem;
-    }
-
-    .bottom-section {
-        padding: 0 5%;
-    }
-
     .about-card,
     .subscribe-card {
-        padding: 23px;
+        width: 100%;
+        max-width: 450px;
+        margin: 0 auto;
     }
 
     .footer-details {
         flex-direction: column;
         gap: 7px;
     }
-
-  }
-
+}
