@@ -1,186 +1,174 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Focus & Code - A student's journey toward productivity, personal growth, and programming.">
+    <title>Focus & Code | Productivity and Personal Growth</title>
 
-    <meta name="description" content="Focus & Code - A student blog about productivity, study habits, programming, and personal growth.">
-
-    <title>Focus & Code</title>
-
-    <!-- External CSS -->
     <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+25&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-    <!-- HEADER -->
+    <!-- HEADER / NAVIGATION -->
+    <header class="header" id="home">
+        <div class="logo">
+            <span class="logo-symbol">〽</span>
+            <h1>Focus &amp; Code</h1>
+        </div>
 
-    <header class="site-header" id="home">
-
-        <a class="brand" href="#home" aria-label="Focus and Code home">
-            <span class="brand-mark" aria-hidden="true">〽</span>
-            <span>Focus &amp; Code</span>
-        </a>
-
-        <nav class="main-nav" aria-label="Main navigation">
+        <nav class="navigation">
             <a href="#home">Home</a>
             <a href="#about">About Me</a>
             <a href="#contacts">Contacts</a>
         </nav>
-
     </header>
 
 
-    <main>
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <h2>The Journey Toward<br>
+                Productivity and Personal<br>
+                Growth
+            </h2>
+        </div>
+    </section>
 
-        <!-- HERO SECTION -->
 
-        <section class="hero">
+    <!-- MAIN CONTENT -->
+    <main class="main-content">
 
-            <h1>
-                The Journey Toward Productivity and Personal Growth
-            </h1>
+        <!-- SECTION 1: STUDY HABITS -->
+        <section class="feature-section" id="study">
 
-            <div class="hero-images">
-
+            <div class="feature-image">
                 <img
-                    src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=700&q=85"
-                    alt="Close-up of electronic technology and computer components">
+                    src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?w=1000"
+                    alt="Student studying and writing notes at a desk"
+                >
+                <h3>The Challenge of Staying Focused</h3>
+            </div>
 
-                <img
-                    src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=700&q=85"
-                    alt="Peaceful landscape beneath a bright sky">
+            <div class="feature-card">
+                <h3>The Challenge of Staying Focused</h3>
 
-                <img
-                    src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e?auto=format&fit=crop&w=700&q=85"
-                    alt="Mountain landscape beside a lake">
+                <p>
+                    Discover effective study habits and time management
+                    techniques to improve productivity.
+                </p>
 
-                <img
-                    src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=700&q=85"
-                    alt="Calm beach and ocean scenery">
-
+                <a href="#study-details" class="learn-more">Learn More</a>
             </div>
 
         </section>
 
 
-        <!-- MAIN CONTENT -->
+        <!-- SECTION 2: PROGRAMMING -->
+        <section class="feature-section reverse" id="programming">
 
-        <section class="content">
+            <div class="feature-card">
+                <h3>Developing Skills Through Programming</h3>
 
-            <!-- FIRST CONTENT: STUDY HABITS -->
+                <p>
+                    Discover coding skills through studying programming
+                    habits and consistent practice.
+                </p>
 
-            <article class="feature-row" id="study">
+                <a href="#programming-details" class="learn-more">Learn More</a>
+            </div>
 
-                <div class="feature-image">
-
-                    <img
-                        src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=1100&q=85"
-                        alt="Student studying with notebooks and a laptop near a window">
-
-                </div>
-
-                <div class="feature-copy">
-
-                    <h2>The Challenge of Staying Focused</h2>
-
-                    <p>
-                        Discover effective study habits and time management
-                        techniques to improve productivity.
-                    </p>
-
-                    <a class="learn-more" href="#about">
-                        Learn More
-                    </a>
-
-                </div>
-
-            </article>
-
-
-            <!-- SECOND CONTENT: PROGRAMMING -->
-
-            <article class="feature-row reverse" id="programming">
-
-                <div class="feature-image">
-
-                    <img
-                        src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=1100&q=85"
-                        alt="Programmer working on a computer with code displayed on the screen">
-
-                </div>
-
-                <div class="feature-copy">
-
-                    <h2>Developing Skills Through Programming</h2>
-
-                    <p>
-                        Discover coding skills through studying programming
-                        habits and consistent practice.
-                    </p>
-
-                    <a class="learn-more" href="#about">
-                        Learn More
-                    </a>
-
-                </div>
-
-            </article>
-
-
-            <!-- THIRD CONTENT: HEALTHY LIFESTYLE -->
-
-            <article class="feature-row" id="lifestyle">
-
-                <div class="feature-image">
-
-                    <img
-                        src="https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=1100&q=85"
-                        alt="Students spending time together in a learning environment">
-
-                </div>
-
-                <div class="feature-copy">
-
-                    <h2>Maintaining a Healthy Balanced Lifestyle</h2>
-
-                    <p>
-                        Explore productivity while studying and maintaining
-                        healthy, balanced lifestyle habits.
-                    </p>
-
-                    <a class="learn-more" href="#about">
-                        Learn More
-                    </a>
-
-                </div>
-
-            </article>
+            <div class="feature-image">
+                <img
+                    src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1000"
+                    alt="Computer workstation used for programming and coding"
+                >
+                <h3>Developing Skills Through Programming</h3>
+            </div>
 
         </section>
 
 
-        <!-- ABOUT ME AND SUBSCRIPTION -->
+        <!-- SECTION 3: HEALTHY LIFESTYLE -->
+        <section class="feature-section" id="lifestyle">
 
+            <div class="feature-image">
+                <img
+                    src="https://images.unsplash.com/photo-1529390079861-591de354faf5?w=1000"
+                    alt="Students sharing a meal together"
+                >
+                <h3>Maintaining a Healthy Balanced Lifestyle</h3>
+            </div>
+
+            <div class="feature-card">
+                <h3>Maintaining a Healthy Balanced Lifestyle</h3>
+
+                <p>
+                    Learn about productivity, balanced routines,
+                    and maintaining healthy lifestyle habits.
+                </p>
+
+                <a href="#lifestyle-details" class="learn-more">Learn More</a>
+            </div>
+
+        </section>
+
+
+        <!-- ADDITIONAL INFORMATION -->
+        <section class="details-section" id="study-details">
+            <h2>Building Better Study Habits</h2>
+            <p>
+                Good study habits help students stay organized,
+                manage their time, and accomplish academic goals.
+                Creating a study schedule and avoiding distractions
+                can make learning more productive.
+            </p>
+        </section>
+
+        <section class="details-section" id="programming-details">
+            <h2>Learning Through Programming</h2>
+            <p>
+                Programming develops problem-solving, creativity,
+                and logical thinking. Consistent practice and
+                learning new coding techniques can help students
+                improve their technical skills.
+            </p>
+        </section>
+
+        <section class="details-section" id="lifestyle-details">
+            <h2>Maintaining a Healthy Lifestyle</h2>
+            <p>
+                A balanced lifestyle includes proper rest,
+                physical activity, healthy meals, and time for
+                personal interests. Taking care of yourself
+                supports better learning and productivity.
+            </p>
+        </section>
+
+
+        <!-- ABOUT ME AND CONTACTS -->
         <section class="bottom-section">
 
             <!-- ABOUT ME -->
-
-            <article class="about-card" id="about">
+            <div class="about-card" id="about">
 
                 <h2>About Me</h2>
 
-                <div class="profile-icon" aria-hidden="true">
-                    ●
+                <div class="profile-icon">
+                    <span>👤</span>
                 </div>
 
                 <p>
-                    Hello! I’m a student who enjoys technology,
+                    Hello! I'm a student who enjoys technology,
                     programming, and learning new things.
-                    Through Focus &amp; Code, I share my journey
+                    Through Focus and Code, I share my journey
                     in improving study habits, developing
                     productivity, and exploring programming.
                     My goal is to keep learning, grow my skills,
@@ -188,35 +176,37 @@
                     themselves.
                 </p>
 
-            </article>
+            </div>
 
 
-            <!-- SUBSCRIBE -->
+            <!-- CONTACTS -->
+            <div class="contact-card" id="contacts">
 
-            <section class="subscribe-card" id="contacts">
+                <h2>Stay Updated!<br>Get the Latest!</h2>
 
-                <h2>Stay Updated!</h2>
-
-                <p>Get the latest from Focus &amp; Code.</p>
-
-                <form class="subscribe-form" id="subscribe-form">
+                <form class="subscribe-form" id="subscribeForm">
 
                     <input
                         type="email"
-                        name="email"
-                        placeholder="markjohnflumen@gmail.com"
-                        aria-label="Your email address"
-                        required>
+                        id="email"
+                        placeholder="Enter your email address"
+                        aria-label="Email address"
+                        required
+                    >
 
-                    <button type="submit">
-                        Subscribe
-                    </button>
+                    <button type="submit">Subscribe</button>
 
                 </form>
 
-                <p class="form-note" id="form-note" aria-live="polite"></p>
+                <p class="subscribe-message" id="subscribeMessage"
+                   aria-live="polite"></p>
 
-            </section>
+                <div class="contact-info">
+                    <p>Email: yourname@example.com</p>
+                    <p>Phone: 09XXXXXXXXX</p>
+                </div>
+
+            </div>
 
         </section>
 
@@ -224,72 +214,69 @@
 
 
     <!-- FOOTER -->
+    <footer class="footer">
 
-    <footer class="site-footer">
+        <div class="social-links">
 
-        <div class="footer-details">
+            <a href="mailto:yourname@example.com"
+               aria-label="Email">
+                <span class="social-icon">✉</span>
+                <span>Email</span>
+            </a>
 
-            <span>Ai_Building Videos</span>
+            <a href="https://www.facebook.com/"
+               target="_blank" rel="noopener noreferrer"
+               aria-label="Facebook">
+                <span class="social-icon">f</span>
+                <span>Facebook</span>
+            </a>
 
-            <span>@mjfl</span>
+            <a href="https://www.youtube.com/"
+               target="_blank" rel="noopener noreferrer"
+               aria-label="YouTube">
+                <span class="social-icon">▶</span>
+                <span>YouTube</span>
+            </a>
 
-            <span>Mark John Lumen</span>
+            <a href="https://www.tiktok.com/"
+               target="_blank" rel="noopener noreferrer"
+               aria-label="TikTok">
+                <span class="social-icon">♪</span>
+                <span>TikTok</span>
+            </a>
+
+            <a href="https://www.instagram.com/"
+               target="_blank" rel="noopener noreferrer"
+               aria-label="Instagram">
+                <span class="social-icon">◎</span>
+                <span>Instagram</span>
+            </a>
 
         </div>
-
-
-        <!-- SOCIAL MEDIA LINKS -->
-
-        <div class="social-links" aria-label="Social media links">
-
-            <a href="mailto:markjohnflumen@gmail.com" aria-label="Email">
-                ✉
-            </a>
-
-            <a href="#" aria-label="Facebook">
-                f
-            </a>
-
-            <a href="#" aria-label="YouTube">
-                ▶
-            </a>
-
-            <a href="#" aria-label="TikTok">
-                ♪
-            </a>
-
-            <a href="#" aria-label="X">
-                X
-            </a>
-
-        </div>
-
 
         <p class="copyright">
-            © 2026 Focus &amp; Code. All rights reserved.
+            © 2026 Focus &amp; Code. All Rights Reserved.
         </p>
 
     </footer>
 
 
-    <!-- JAVASCRIPT -->
-
+    <!-- SUBSCRIPTION INTERACTION -->
     <script>
+        const subscribeForm = document.getElementById("subscribeForm");
+        const subscribeMessage = document.getElementById("subscribeMessage");
 
-        document.getElementById("subscribe-form").addEventListener("submit", function(event) {
-
+        subscribeForm.addEventListener("submit", function(event) {
             event.preventDefault();
 
-            document.getElementById("form-note").textContent =
-                "Thank you for your interest in Focus & Code!";
+            const email = document.getElementById("email").value;
 
-            this.reset();
+            subscribeMessage.textContent =
+                "Thank you! Your email has been entered: " + email;
 
+            subscribeForm.reset();
         });
-
     </script>
 
 </body>
-
 </html>
-  
