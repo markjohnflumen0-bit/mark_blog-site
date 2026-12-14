@@ -1,4 +1,7 @@
 
+/* =================================
+   ROOT VARIABLES
+================================= */
 
 :root {
     --navy: #173B75;
@@ -7,8 +10,14 @@
     --pink: #F5AFCB;
     --white: #FFFFFF;
     --black: #171717;
+
     --shadow: 0 4px 10px rgba(25, 49, 83, 0.16);
 }
+
+
+/* =================================
+   GENERAL SETTINGS
+================================= */
 
 * {
     margin: 0;
@@ -18,10 +27,22 @@
 }
 
 body {
-    font-family: "Jersey 25", sans-serif;
+    font-family: Arial, sans-serif;
     background-color: var(--white);
     color: var(--navy);
     line-height: 1.5;
+}
+
+h1, h2, h3,
+.navigation a,
+.learn-more,
+.subscribe-form button {
+    font-family: "Jersey 25", sans-serif;
+    font-weight: normal;
+}
+
+img {
+    max-width: 100%;
 }
 
 
@@ -33,9 +54,11 @@ body {
     width: 100%;
     min-height: 100px;
     padding: 20px 4%;
+
     display: flex;
     align-items: center;
     justify-content: space-between;
+
     background-color: var(--white);
 }
 
@@ -48,7 +71,6 @@ body {
 .logo h1 {
     font-size: 45px;
     color: var(--navy);
-    font-weight: normal;
 }
 
 .logo-symbol {
@@ -67,10 +89,13 @@ body {
 .navigation a {
     text-decoration: none;
     color: var(--navy);
+
     background-color: var(--blue);
     padding: 10px 22px;
+
     border-radius: 15px;
     font-size: 22px;
+
     transition: 0.3s;
 }
 
@@ -87,16 +112,19 @@ body {
 .hero {
     width: 100%;
     min-height: 390px;
+
     background-color: var(--blue);
+
     display: flex;
-    align-items: flex-start;
+    align-items: center;
+
     padding: 65px 7%;
 }
 
 .hero-content h2 {
     color: var(--navy);
+
     font-size: clamp(42px, 5vw, 64px);
-    font-weight: normal;
     line-height: 1.1;
 }
 
@@ -108,7 +136,8 @@ body {
 .main-content {
     width: 100%;
     max-width: 1500px;
-    margin: auto;
+
+    margin: 0 auto;
     padding: 65px 3%;
 }
 
@@ -121,6 +150,7 @@ body {
     display: flex;
     align-items: center;
     justify-content: space-between;
+
     gap: 7%;
     margin-bottom: 120px;
 }
@@ -131,35 +161,34 @@ body {
 }
 
 
-/* IMAGE */
+/* FEATURE IMAGES */
 
 .feature-image img {
+    display: block;
+
     width: 100%;
     height: 270px;
+
     object-fit: cover;
+
     border-radius: 15px;
     box-shadow: var(--shadow);
-    display: block;
-}
-
-.feature-image h3 {
-    font-size: 27px;
-    text-align: center;
-    color: var(--navy);
-    margin-top: 12px;
-    font-weight: normal;
 }
 
 
-/* TEXT CARD */
+/* FEATURE TEXT CARDS */
 
 .feature-card {
     background-color: var(--blue);
+
     border: 1px solid rgba(23, 59, 117, 0.25);
     border-radius: 30px;
+
     padding: 40px;
     min-height: 220px;
+
     box-shadow: var(--shadow);
+
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -168,23 +197,26 @@ body {
 .feature-card h3 {
     font-size: 29px;
     color: var(--navy);
-    font-weight: normal;
+
     margin-bottom: 15px;
 }
 
 .feature-card p {
-    font-size: 22px;
+    font-size: 18px;
     color: var(--navy);
+
     margin-bottom: 25px;
 }
 
 .learn-more {
     display: inline-block;
     width: fit-content;
+
     color: var(--black);
     text-decoration: none;
+
     font-size: 25px;
-    font-weight: bold;
+
     transition: 0.3s;
 }
 
@@ -200,8 +232,10 @@ body {
 
 .details-section {
     background-color: var(--light-blue);
+
     padding: 35px;
     margin: 35px 0;
+
     border-radius: 20px;
     scroll-margin-top: 20px;
 }
@@ -209,12 +243,12 @@ body {
 .details-section h2 {
     font-size: 32px;
     color: var(--navy);
+
     margin-bottom: 12px;
-    font-weight: normal;
 }
 
 .details-section p {
-    font-size: 21px;
+    font-size: 18px;
     color: var(--navy);
 }
 
@@ -225,9 +259,11 @@ body {
 
 .bottom-section {
     display: flex;
-    align-items: flex-start;
+    align-items: stretch;
     justify-content: space-between;
+
     gap: 7%;
+
     margin-top: 150px;
     margin-bottom: 120px;
 }
@@ -235,8 +271,10 @@ body {
 .about-card,
 .contact-card {
     background-color: var(--blue);
+
     border: 1px solid rgba(23, 59, 117, 0.25);
     border-radius: 25px;
+
     box-shadow: var(--shadow);
     padding: 35px;
 }
@@ -250,7 +288,7 @@ body {
 .contact-card h2 {
     color: var(--navy);
     font-size: 32px;
-    font-weight: normal;
+
     margin-bottom: 20px;
 }
 
@@ -260,9 +298,12 @@ body {
 .profile-icon {
     width: 100px;
     height: 100px;
+
     background: linear-gradient(135deg, #28BCE5, #0875BC);
+
     border-radius: 50%;
     margin: 0 auto 25px;
+
     display: flex;
     align-items: center;
     justify-content: center;
@@ -273,13 +314,15 @@ body {
 }
 
 .about-card p {
-    font-size: 24px;
+    font-size: 18px;
     color: var(--navy);
     text-align: left;
 }
 
 
-/* CONTACT CARD */
+/* =================================
+   CONTACT CARD
+================================= */
 
 .contact-card {
     width: 41%;
@@ -291,34 +334,45 @@ body {
 }
 
 
-/* SUBSCRIBE FORM */
+/* SUBSCRIPTION FORM */
 
 .subscribe-form {
     display: flex;
     flex-direction: column;
+
     gap: 15px;
     margin: 25px 0;
 }
 
 .subscribe-form input {
     width: 100%;
+
     padding: 15px;
+
     border: none;
     border-radius: 15px;
     outline: none;
+
     background-color: var(--pink);
+
     font-family: Arial, sans-serif;
     font-size: 14px;
 }
 
+.subscribe-form input:focus {
+    outline: 2px solid var(--navy);
+}
+
 .subscribe-form button {
     padding: 12px;
+
     background-color: var(--pink);
     border: none;
     border-radius: 15px;
+
     color: var(--navy);
-    font-family: "Jersey 25", sans-serif;
     font-size: 22px;
+
     cursor: pointer;
     transition: 0.3s;
 }
@@ -329,13 +383,14 @@ body {
 }
 
 .subscribe-message {
-    font-size: 17px;
+    font-size: 15px;
+    overflow-wrap: anywhere;
     margin-bottom: 10px;
 }
 
 .contact-info {
     margin-top: 20px;
-    font-size: 20px;
+    font-size: 18px;
     overflow-wrap: anywhere;
 }
 
@@ -346,8 +401,11 @@ body {
 
 .footer {
     width: 100%;
+
     background-color: var(--pink);
+
     border-radius: 70px 70px 0 0;
+
     padding: 55px 5% 25px;
     text-align: center;
 }
@@ -356,6 +414,7 @@ body {
     display: flex;
     justify-content: space-around;
     align-items: center;
+
     flex-wrap: wrap;
     gap: 25px;
 }
@@ -363,11 +422,14 @@ body {
 .social-links a {
     text-decoration: none;
     color: var(--navy);
+
     display: flex;
     flex-direction: column;
     align-items: center;
+
     gap: 8px;
     font-size: 19px;
+
     transition: 0.3s;
 }
 
@@ -378,11 +440,14 @@ body {
 .social-icon {
     width: 42px;
     height: 42px;
+
     border-radius: 50%;
     background-color: var(--white);
+
     display: flex;
     align-items: center;
     justify-content: center;
+
     font-family: Arial, sans-serif;
     font-weight: bold;
     font-size: 25px;
@@ -431,15 +496,15 @@ body {
     }
 
     .feature-card h3 {
-        font-size: 24px;
+        font-size: 25px;
     }
 
     .feature-card p {
-        font-size: 19px;
+        font-size: 17px;
     }
 
     .about-card p {
-        font-size: 20px;
+        font-size: 17px;
     }
 }
 
@@ -450,9 +515,12 @@ body {
 
 @media screen and (max-width: 600px) {
 
+    /* HEADER */
+
     .header {
         flex-direction: column;
         gap: 18px;
+
         padding: 20px 12px;
     }
 
@@ -475,22 +543,32 @@ body {
         padding: 8px 14px;
     }
 
+
+    /* HERO */
+
     .hero {
         min-height: 260px;
         padding: 45px 7%;
     }
 
     .hero-content h2 {
-        font-size: 39px;
+        font-size: clamp(32px, 9vw, 39px);
     }
+
+
+    /* MAIN CONTENT */
 
     .main-content {
         padding: 40px 5%;
     }
 
+
+    /* FEATURE SECTIONS */
+
     .feature-section {
         flex-direction: column;
         gap: 25px;
+
         margin-bottom: 75px;
     }
 
@@ -507,12 +585,9 @@ body {
         height: 220px;
     }
 
-    .feature-image h3 {
-        font-size: 23px;
-    }
-
     .feature-card {
         min-height: 200px;
+
         padding: 25px;
         border-radius: 22px;
     }
@@ -522,12 +597,15 @@ body {
     }
 
     .feature-card p {
-        font-size: 19px;
+        font-size: 17px;
     }
 
     .learn-more {
         font-size: 22px;
     }
+
+
+    /* ADDITIONAL DETAILS */
 
     .details-section {
         padding: 25px;
@@ -538,12 +616,16 @@ body {
     }
 
     .details-section p {
-        font-size: 18px;
+        font-size: 17px;
     }
+
+
+    /* ABOUT ME AND CONTACTS */
 
     .bottom-section {
         flex-direction: column;
         gap: 30px;
+
         margin-top: 80px;
         margin-bottom: 70px;
     }
@@ -555,12 +637,15 @@ body {
     }
 
     .about-card p {
-        font-size: 20px;
+        font-size: 17px;
     }
 
     .contact-card h2 {
         font-size: 29px;
     }
+
+
+    /* FOOTER */
 
     .footer {
         border-radius: 40px 40px 0 0;
@@ -580,4 +665,40 @@ body {
     .copyright {
         font-size: 14px;
     }
+
 }
+
+
+/* =================================
+   SMALL MOBILE SCREENS
+================================= */
+
+@media screen and (max-width: 360px) {
+
+    .logo h1 {
+        font-size: 30px;
+    }
+
+    .navigation a {
+        font-size: 15px;
+        padding: 8px 11px;
+    }
+
+    .hero-content h2 {
+        font-size: 31px;
+    }
+
+    .feature-image img {
+        height: 190px;
+    }
+
+    .feature-card {
+        padding: 20px;
+    }
+
+    .social-links {
+        gap: 18px;
+    }
+
+    }
+        
